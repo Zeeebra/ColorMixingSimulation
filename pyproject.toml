@@ -1,0 +1,15 @@
+[project]
+name = "colormixingsim"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ipython>=9.4.0",
+    "matplotlib>=3.10.5",
+    "notebook>=7.4.5",
+    "numpy>=2.3.2",
+    "opencv-python>=4.11.0.86",
+    "scikit-learn>=1.7.1",
+    "tqdm>=4.67.1",
+]
